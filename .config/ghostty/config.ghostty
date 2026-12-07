@@ -1,5 +1,5 @@
 # custom shader
-custom-shader = ~/.config/ghostty/shaders/cursor-trail.glsl
+custom-shader = ~/.config/ghostty/shaders/lantern.glsl
 custom-shader = ~/.config/ghostty/shaders/phosphor-glow.glsl
 config-file = ?auto/theme.ghostty
 # custom app icon
